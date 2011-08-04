@@ -18,7 +18,7 @@ Now that you got the source, you can build it. There are 2 different ways to bui
    1. Choose File -> Import..  
    1. In the import dialog choose "Existing Projects into Workspace" and click "Next"
    1. As root directory, choose the directory where you put the source tree and click "Finish"
-1. **Using [Apache Ant](http://ant.apache.org/)**
+1. **Using [Apache Ant](http://ant.apache.org/)**  
    Ant is a command-line utility mainly used to compile Java programs like arden2bytecode.  
    1. First of all, you need to have [ant](http://ant.apache.org/) installed and the binary being in the path of your environment.
    1. Further, you need a [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html) of at least version 6 to be able to compile the Java Sources.
