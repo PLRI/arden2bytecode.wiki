@@ -13,7 +13,7 @@ Clone or extract the files to a directory of your choice.
 ## Building the source
 Now that you got the source, you can build it. There are 2 different ways to build it:
 
-1. **Using [Eclipse](http://www.eclipse.org/)**  
+1. **Using [Eclipse](http://www.eclipse.org/) (recommended)**  
    If you want to use Eclipse, import the Eclipse project coming with the source code.  
    1. Choose File -> Import..  
    1. In the import dialog choose "Existing Projects into Workspace" and click "Next"
