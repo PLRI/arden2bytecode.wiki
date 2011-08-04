@@ -15,9 +15,11 @@ Now that you got the source, you can build (compile) it. There are 2 different w
 
 1. **Using [Eclipse](http://www.eclipse.org/) (recommended)**  
    If you want to use Eclipse, import the Eclipse project coming with the source code.  
-   1. Choose File -> Import..  
+   1. Choose **File -> Import...** from the Eclipse menu.
    1. In the import dialog choose "Existing Projects into Workspace" and click "Next"
    1. As root directory, choose the directory where you put the source tree and click "Finish"
+   1. Now the project arden2bytecode should be imported and opened on the left side of your Eclipse IDE window (in the Package Explorer).
+   1. Build the project by choosing **Project -> Build Project...** from the Eclipse menu.
 1. **Using [Apache Ant](http://ant.apache.org/)**  
    Ant is a command-line utility mainly used to compile Java programs like arden2bytecode.  
    1. First of all, you need to have [ant](http://ant.apache.org/) installed and the binary being in the path of your environment.
