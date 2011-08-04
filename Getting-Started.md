@@ -19,8 +19,16 @@ Now that you got the source, you can build it. There are 2 different ways to bui
    1. In the import dialog choose "Existing Projects into Workspace" and click "Next"
    1. As root directory, choose the directory where you put the source tree and click "Finish"
 1. **Using [Apache Ant](http://ant.apache.org/)**
+   1. First of all, you need to have [ant](http://ant.apache.org/) installed and in the path of your environment.
+   1. Further, you need a [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html) of at least version 6 to be able to compile the Java Sources.
    1. Using a shell (command line interpreter), switch to the directory containing the source code (build.xml should be located in that directory).
-   1. Type `ant compile`
+   1. Type `ant`, to start the compile process.
+
+The compiled Java program should now reside in subdirectory `bin/` of the source tree.
 
 ## Launching arden2bytecode
 Having built the source, you can now launch the arden2bytecode compiler.
+
+1. Do this by switching to the `bin/` subdirectory of the source tree.
+1. Enter `java arden.MainClass <Path to MLM-File>` on the command prompt.  
+   E.g. `java arden.MainClass ../src/arden/tests/x2.1.mlm`
