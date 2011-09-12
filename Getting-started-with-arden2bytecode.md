@@ -1,6 +1,6 @@
-In the following, I will explain how to get arden2bytecode running.
+In the following, I will explain how to run a simple Hello World program with arden2bytecode.
 
-arden2bytecode is a Java program thus it requires a Java Runtime Environment (JRE) on your machine. If you already have such a JRE, you can proceed with step 2.
+arden2bytecode is a Java program, thus it requires a Java Runtime Environment (JRE) on your machine. If you already have such a JRE, you can proceed with step 2.
 
 ## 1. Install a Java Runtime Environment (JRE)
 
@@ -20,7 +20,8 @@ arden2bytecode is a Java program thus it requires a Java Runtime Environment (JR
 
 1. Start a command line interpreter (Windows) or terminal window (MacOS, Linux)
 
-1. Change to the directory you extracted the files to
+1. Change to the directory you extracted the files to:
+   `cd /path/to/arden2bytecode`
 
 1. Type `arden2bytecode -?` to display the options of the arden2bytecode compiler.
 
