@@ -1,3 +1,6 @@
 Welcome to the arden2bytecode wiki!
 
-If you want to get arden2bytecode running, check out the [[Getting Started with arden2bytecode]] wiki page.
+This is the common place for documentation regarding the arden2bytecode compiler.
+
+* If you want to get arden2bytecode running, check out the [[Getting Started with arden2bytecode]] wiki page.
+* If you want to compile arden2bytecode from source, check out the [[Compiling arden2bytecode from source]] wiki page.
