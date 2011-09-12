@@ -23,8 +23,8 @@ arden2bytecode is a Java program, thus it requires a Java Runtime Environment (J
 1. Change to the directory you extracted the files to:
    `cd /path/to/arden2bytecode`
 
-1. Type `arden2bytecode -?` to display the options of the arden2bytecode compiler.
+1. Type `./arden2bytecode -?` to display the options of the arden2bytecode compiler.
 
-1. Type `arden2bytecode -r hello_world.mlm` to run the Hello World program supplied with the binary package.
+1. Type `./arden2bytecode -r hello_world.mlm` to run the Hello World program supplied with the binary package.
 
 1. You should see the copyright note displayed with every start of arden2bytecode and the words 'Hello World!' as output of the command entered before.
