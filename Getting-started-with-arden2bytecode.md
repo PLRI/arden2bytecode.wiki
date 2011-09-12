@@ -14,11 +14,11 @@ arden2bytecode is a Java program, thus it requires a Java Runtime Environment (J
 
 1. Click the 'Download'-button on the arden2bytecode project page.
 
-1. Choose the most recent binary package either as .zip-file for Windows or as .tar.gz-file for Linux and MacOS. Download to a directory of your choice
+1. Choose the most recent binary package either as .zip-file for Windows or as .tar.gz-file for Linux and MacOS. Download to a directory of your choice.
 
 1. Extract the downloaded binary package to a directory of your choice.
 
-1. Start a command line interpreter (Windows) or terminal window (MacOS, Linux)
+1. Start a command line interpreter (Windows) or terminal window (MacOS, Linux).
 
 1. Change to the directory you extracted the files to:
    `cd /path/to/arden2bytecode`
