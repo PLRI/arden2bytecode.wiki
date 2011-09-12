@@ -25,7 +25,7 @@ Now that you got the source, you can build (compile) it. There are 2 different w
    1. First of all, you need to have [ant](http://ant.apache.org/) installed and the binary being in the path of your environment.
    1. Further, you need a [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/index.html) of at least version 6 to be able to compile the Java Sources.
    1. Using a shell (command line interpreter), switch to the directory containing the source code (build.xml should be located in that directory).
-   1. Type `ant`, to start the compile process.
+   1. Type `ant`, to start the compile procedure.
 
 The compiled Java program should now reside in subdirectory `bin/` of the source tree.
 
