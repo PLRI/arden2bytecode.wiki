@@ -24,8 +24,8 @@ arden2bytecode is a Java program, thus it requires a Java Runtime Environment (J
    `cd /path/to/arden2bytecode`
 
 1. Type  
-   `arden2bytecode -?` (Windows)  or
-   `./arden2bytecode -?` (Linux, MacOS)
+   `arden2bytecode -?` (Windows) or  
+   `./arden2bytecode -?` (Linux, MacOS)  
    to display the options of the arden2bytecode compiler.
 
 1. Type  
