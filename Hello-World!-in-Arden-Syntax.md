@@ -18,7 +18,7 @@ File `hello_world.mlm`:
 	  keywords:  hello world;;
 	  citations:  ;;
 
-	knowledge: /* This section contains - among other stuff - the program logic itself. */
+	knowledge: /* This section contains - among other stuff - the actual program logic. */
 	  type:  data-driven;;
 
 	  data:
