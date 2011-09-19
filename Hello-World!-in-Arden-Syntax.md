@@ -57,4 +57,4 @@ The output should be:
 	"Hello world!"
 	There was no return value.
 
-Now that you have a starting point for working with Arden Syntax, you can experiment with the Arden Syntax ([[]]) or try out different command line parameters ([[arden2bytecode command line reference]]).
+Now that you have a starting point for working with Arden Syntax, you can experiment with the Arden Syntax ([[Introduction to Arden Syntax]]) or try out different command line parameters ([[arden2bytecode command line reference]]).
