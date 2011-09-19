@@ -10,7 +10,7 @@ http://github.com/hflicka/arden2bytecode
   Display help to command line options.
 * **-c**, **--compile**  
   Compile the input files (must be of .mlm type) and write output of compiler to .class files.
-* **-o** FILE, **--output** FILE
+* **-o** FILE, **--output** FILE  
   Output .class file to write compiled MLM to. This is intended to be used in conjunction with **-c**.
 * **-r**, **--run**  
   Run the input files directly. The input files must be either .mlm files or already compiled .class MLMs.
