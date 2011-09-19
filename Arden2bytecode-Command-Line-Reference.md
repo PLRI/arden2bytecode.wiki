@@ -13,7 +13,7 @@ http://github.com/hflicka/arden2bytecode
 * **-o** FILE, **--output** FILE  
   Output .class file to write compiled MLM to. This is intended to be used in conjunction with **-c**.
 * **-r**, **--run**  
-  Run the input files directly. The input files must be either .mlm files or already compiled .class MLMs.
+  Run the input files directly. The input files must be either .mlm files which will be compiled in-memory or already compiled .class MLMs.
 * **-v**, **--verbose**  
   Verbose output mode.  
   For example the input files will be explicitly listed in this mode.
