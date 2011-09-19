@@ -43,3 +43,18 @@ File `hello_world.mlm`:
 
 	end:
 
+## Running the Hello World example
+
+To run the above MLM, put it in a directory where you can start the arden2bytecode compiler and type `arden2bytecode -r hello_world.mlm` on a command prompt.  
+The output should be:
+
+	arden2bytecode Compiler and Runtime Environment
+	Copyright 2010-2011 Daniel Grunwald, Hannes Flicka
+
+	This program is free software; you can redistribute it and/or modify it
+	under the terms of the GNU General Public License.
+
+	"Hello world!"
+	There was no return value.
+
+Now that you have a starting point for working with Arden Syntax, you can experiment with the Arden Syntax ([[]]) or try out different command line parameters ([[arden2bytecode command line reference]]).
