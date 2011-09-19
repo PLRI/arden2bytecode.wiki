@@ -19,3 +19,12 @@ http://github.com/hflicka/arden2bytecode
   For example the input files will be explicitly listed in this mode.
 * **-n**, **--nologo**  
   Don't display the header with program name and licensing information.
+
+### Input Files
+All further command line arguments will be regarded as input files.
+
+## Example
+* `arden2bytecode -r hello_world.mlm`  
+  Will compile and run `hello_world.mlm` without saving to .class file.
+* `arden2bytecode -o hello_world.class -c hello_world.mlm`  
+  Compile `hello_world.mlm` and save to `hello_world.class`. The MLM will not be run.
