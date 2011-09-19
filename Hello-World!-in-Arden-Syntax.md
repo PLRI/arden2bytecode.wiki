@@ -23,7 +23,7 @@ File `hello_world.mlm`:
 
 	  data:
 	      queue_dest := destination
-	        {'queue', 'name'="STDOUT"};
+	        {'queue', 'name'="STDOUT"}; /* This is implementation specific. */
 	      ;;
 
 	  evoke:
@@ -34,7 +34,7 @@ File `hello_world.mlm`:
 
 	  action:
 	      write "Hello world!"
-	        at queue_dest;
+	        at queue_dest; /* The actual output. */
 	      ;;
 
 	  urgency:  50;;
