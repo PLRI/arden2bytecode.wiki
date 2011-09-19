@@ -32,6 +32,7 @@ All further command line arguments will be regarded as input files.
   Run already compiled MLM `hello_world.class`.
 * `arden2bytecode -nr hello_world.mlm`  
   Run MLM without displaying logo.
-* `arden2bytecode -c *.mlm`
-  Compile all MLMs in one directory. This will only work if your command line interpreter 
+* `arden2bytecode -nvc *.mlm`  
+  Compile all MLMs in one directory verbosely. Don't display logo.  
+  This will only work if your command line interpreter 
   supports expansion of `*` arguments.
