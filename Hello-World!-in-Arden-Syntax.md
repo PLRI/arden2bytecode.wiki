@@ -23,7 +23,7 @@ File `hello_world.mlm`:
 
 	  data:
 	      queue_dest := destination
-	        {'queue', 'name'="STDOUT"}; /* This is implementation specific. */
+	        {'queue', 'name'="STDOUT"}; /* The 'destination' statement is implementation specific. */
 	      ;;
 
 	  evoke:
