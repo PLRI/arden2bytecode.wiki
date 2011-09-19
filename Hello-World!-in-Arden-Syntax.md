@@ -24,6 +24,8 @@ File `hello_world.mlm`:
 	  data:
 	      queue_dest := destination
 	        {'queue', 'name'="STDOUT"}; /* The 'destination' statement is implementation specific. */
+	          /* For further information, have a look at the documentation of 
+	             your runtime environment. In our case, this is arden2bytecode. */
 	      ;;
 
 	  evoke:
