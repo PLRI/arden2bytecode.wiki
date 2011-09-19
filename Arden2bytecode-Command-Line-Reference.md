@@ -23,7 +23,7 @@ http://github.com/hflicka/arden2bytecode
 ### Input Files
 All further command line arguments will be regarded as input files.
 
-## Example
+## Examples
 * `arden2bytecode -r hello_world.mlm`  
   Will compile and run `hello_world.mlm` without saving to .class file.
 * `arden2bytecode -o hello_world.class -c hello_world.mlm`  
