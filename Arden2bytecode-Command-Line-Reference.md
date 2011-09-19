@@ -28,3 +28,10 @@ All further command line arguments will be regarded as input files.
   Will compile and run `hello_world.mlm` without saving to .class file.
 * `arden2bytecode -o hello_world.class -c hello_world.mlm`  
   Compile `hello_world.mlm` and save to `hello_world.class`. The MLM will not be run.
+* `arden2bytecode -r hello_world.class`  
+  Run already compiled MLM `hello_world.class`.
+* `arden2bytecode -nr hello_world.mlm`  
+  Run MLM without displaying logo.
+* `arden2bytecode -c *.mlm`
+  Compile all MLMs in one directory. This will only work if your command line interpreter 
+  supports expansion of `*` arguments.
