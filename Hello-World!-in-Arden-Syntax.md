@@ -1,7 +1,8 @@
 The following shows how to output a Hello World! message on standard output using Arden Syntax.  
 File `hello_world.mlm`:
 
-	maintenance:
+	/* This is a comment. */
+	maintenance: /* This section covers general information about this Medical Logic Module (MLM) */
 	  title:  hello world;;
 	  mlmname:  hello_world;;
 	  arden:  Version 2.1;;  version:  1.70;;
@@ -11,18 +12,18 @@ File `hello_world.mlm`:
 	  date:  2011-09-08;;
 	  validation:  testing;;
 
-	library:
+	library: /* This section contains additional metadata such that you can find this MLM in larger databases */
 	  purpose:  demonstration of arden syntax;;
 	  explanation:  ;;
 	  keywords:  hello world;;
 	  citations:  ;;
 
-	knowledge:
+	knowledge: /* This section contains - among other stuff - the program logic itself. */
 	  type:  data-driven;;
 
 	  data:
 	      queue_dest := destination
-		  {'queue', 'name'="STDOUT"};
+	        {'queue', 'name'="STDOUT"};
 	      ;;
 
 	  evoke:
