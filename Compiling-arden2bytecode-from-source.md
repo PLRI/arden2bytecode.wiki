@@ -27,11 +27,19 @@ Now that you got the source, you can build (compile) it. There are 2 different w
    1. Using a shell (command line interpreter), switch to the directory containing the source code (build.xml should be located in that directory).
    1. Type `ant`, to start the compile procedure.
 
-The compiled Java program should now reside in subdirectory `bin/` of the source tree.
+The compiled Java program should now reside in subdirectory `bin/` of the source tree.  
+Also, a JAR package of all the binaries should be built in the 'dist/' subdirectory.
 
 ## Launching arden2bytecode
 Having built the source, you can now launch the arden2bytecode compiler.
 
 1. Do this by switching to the `bin/` subdirectory of the source tree.
-1. Enter `java arden.MainClass <Path to MLM-File>` on the command prompt.  
-   E.g. `java arden.MainClass ../src/arden/tests/x2.1.mlm`
+1. Enter `java arden.MainClass -r <Path to MLM-File>` on the command prompt.  
+   E.g. `java arden.MainClass -r ../src/arden/tests/x2.1.mlm`
+
+### Alternatively: Launching the .jar file
+You can also launch the .jar binary package as explained in [[Getting started with arden2bytecode]].
+
+1. Switch to `dist/` subdirectory: `cd dist`
+1. Enter `arden2bytecode -r ../src/arden/tests/x2.5.mlm` on the command prompt to run `x2.5.mlm`.  
+   On Linux, type `./arden2bytecode -r ../src/arden/tests/x2.5.mlm`.
