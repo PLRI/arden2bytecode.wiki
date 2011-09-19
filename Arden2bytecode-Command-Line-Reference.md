@@ -1,7 +1,3 @@
-### Name 
-arden2bytecode Arden Syntax compiler  
-http://github.com/hflicka/arden2bytecode
-
 ### Synopsis
 `arden2bytecode [OPTIONS] [FILE] [FILE...]`
 
