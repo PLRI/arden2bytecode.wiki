@@ -1,4 +1,4 @@
-The following shows how to output a Hello World! message on standard output using Arden Syntax.
+The following shows how to output a Hello World! message on standard output using Arden Syntax.  
 File `hello_world.mlm`:
 
 	maintenance:
@@ -21,11 +21,9 @@ File `hello_world.mlm`:
 	  type:  data-driven;;
 
 	  data:
-	     queue_dest := destination
-
+	      queue_dest := destination
 		  {'queue', 'name'="STDOUT"};
-
-	     ;;
+	      ;;
 
 	  evoke:
 	      null_event;; 
@@ -34,10 +32,11 @@ File `hello_world.mlm`:
 	      conclude true;;
 
 	  action:
-	     write "Hello world!"
-		at queue_dest;
-	     ;;
+	      write "Hello world!"
+	        at queue_dest;
+	      ;;
 
 	  urgency:  50;;
 
 	end:
+
