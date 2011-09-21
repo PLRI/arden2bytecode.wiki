@@ -2,12 +2,13 @@ This wiki page covers some of the features of Arden Syntax. If you want to know 
 
 ## Sample Medical Logic Module (MLM)
 
-	...
+	...to be written...
 
 ## Medical Logic Module (MLM) Structure
 
 A Medical Logic Module consists of three parts or categories, namely _maintenance_, _library_ and _knowledge_.  
-These categories are marked with their corresponding names and a colon.
+These categories are marked with their corresponding names and a colon.  
+The categories make up the top level of the MLM structure as presented in the following (incomplete) MLM:
 
 	maintenance:
 	  /* maintenance slots appear here */
