@@ -45,10 +45,10 @@ File `hello_world.mlm`:
 
 ## Running the Hello World example
 
-To run the above MLM, put it in a directory where you can start the arden2bytecode compiler and type `arden2bytecode -r hello_world.mlm` on a command prompt.  
+To run the above MLM, put it in a directory where you can start the Arden2ByteCode compiler and type `arden2bytecode -r hello_world.mlm` on a command prompt.  
 The output should be:
 
-	arden2bytecode Compiler and Runtime Environment
+	Arden2ByteCode Compiler and Runtime Environment
 	Copyright 2010-2011 Daniel Grunwald, Hannes Flicka
 
 	This program is free software; you can redistribute it and/or modify it
@@ -57,4 +57,4 @@ The output should be:
 	"Hello world!"
 	There was no return value.
 
-Now that you have a starting point for working with Arden Syntax, you can experiment with the Arden Syntax ([[Introduction to Arden Syntax]]) or try out different command line parameters ([[arden2bytecode command line reference]]).
+Now that you have a starting point for working with Arden Syntax, you can experiment with the Arden Syntax ([[Introduction to Arden Syntax]]) or try out different command line parameters ([[Arden2ByteCode command line reference]]).
