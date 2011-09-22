@@ -1,5 +1,5 @@
 ## Getting the source
-To use [arden2bytecode](https://github.com/hflicka/arden2bytecode), first download or clone the source.
+To use [Arden2ByteCode](https://github.com/hflicka/arden2bytecode), first download or clone the source.
 
 You can use `git clone` as follows:  
 `git clone git://github.com/hflicka/arden2bytecode.git`
@@ -30,16 +30,18 @@ Now that you got the source, you can build (compile) it. There are 2 different w
 The compiled Java program should now reside in subdirectory `bin/` of the source tree.  
 Also, a JAR package of all the binaries should be built in the 'dist/' subdirectory.
 
-## Launching arden2bytecode
-Having built the source, you can now launch the arden2bytecode compiler.
+## Launching Arden2ByteCode
+Having built the source, you can now launch the Arden2ByteCode compiler.
 
 1. Do this by switching to the `bin/` subdirectory of the source tree.
 1. Enter `java arden.MainClass -r <Path to MLM-File>` on the command prompt.  
    E.g. `java arden.MainClass -r ../src/arden/tests/x2.1.mlm`
 
 ### Alternatively: Launching the .jar file
-You can also launch the .jar binary package as explained in [[Getting started with arden2bytecode]].
+You can also launch the .jar binary package as explained in [[Getting started with Arden2ByteCode]].
 
 1. Switch to `dist/` subdirectory: `cd dist`
 1. Enter `arden2bytecode -r ../src/arden/tests/x2.5.mlm` on the command prompt to run `x2.5.mlm`.  
    On Linux, type `./arden2bytecode -r ../src/arden/tests/x2.5.mlm`.
+
+More information about the command line options are given in [[Arden2ByteCode Command Line Reference]].
