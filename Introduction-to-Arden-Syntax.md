@@ -23,7 +23,7 @@ This wiki page covers some of the features of Arden Syntax. If you want to know 
 	  data:
 		/* read the blood pressure */
 		height := read last
-		  {'dam'="PDQRES2",'constraints'="C****"; ;'32752'};
+		  {SELECT blood_pressure FROM patient_data}; /* this is specific to your runtime environment */
 		/* If the height is larger than height_treshold, output a message */
 		height_treshold := 180; 
 		queue_dest := destination
