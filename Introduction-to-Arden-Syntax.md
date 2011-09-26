@@ -2,7 +2,53 @@ This wiki page covers some of the features of Arden Syntax. If you want to know 
 
 ## Sample Medical Logic Module (MLM)
 
-	...to be written...
+	maintenance:
+	  title: Height check;;
+	  mlmname: height_check;;
+	  arden: Version 2.1;;  version: 1.02;;
+	  institution: Technical University Brunswick;;
+	  author: Hannes Flicka (h.flicka@tu-bs.de);;
+	  date: 2011-09-20;;
+	  validation: testing;;
+
+	library:
+	  purpose: check how tall a person is;;
+	  explanation: As an example for reading data and writing a message;;
+	  keywords: height; categorization;;
+	  citations: ;;
+
+	knowledge:
+	  type: data-driven;;
+
+	  data:
+		/* read the blood pressure */
+		height := read last
+		  {'dam'="PDQRES2",'constraints'="C****"; ;'32752'};
+		/* If the height is larger than height_treshold, output a message */
+		height_treshold := 180; 
+		queue_dest := destination
+		  {'queue', 'name'="STDOUT"};
+	  ;;
+
+	  evoke: null_event;;
+
+	  logic:
+		if (height is not number) then
+			conclude false;
+		endif;
+		if (height >= height_threshold) then
+			conclude true;
+		else
+			conclude false;
+		endif;
+	  ;;
+
+	  action:
+		write "You're quite a tall person"
+		  at queue_dest;
+	  ;;
+
+	end:
 
 ## Medical Logic Module (MLM) Structure
 
