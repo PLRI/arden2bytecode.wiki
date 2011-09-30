@@ -71,7 +71,7 @@ The categories make up the top level of the MLM structure as presented in the fo
 
 The maintenance category contains general metadata about the MLM such as author, date of creation, title, etc.
 
-In the sample MLM, the metadata consists of `title`, `mlmname`, `arden` version requirement, `institution`, `author`, `specialist`, `date` and `validation`. Many of these are self-explanatory.
+In the sample MLM, the metadata consists of `title`, `mlmname`, `arden` version requirement, `institution`, `author`, `specialist`, `date` and `validation` slots. Many of these slots are self-explanatory.
 
 For `mlmname` only letters, digits and underscores are allowed (no spaces).  
 For `validation` the valid values are:
@@ -81,14 +81,21 @@ For `validation` the valid values are:
 * `testing` - MLM is used for debugging and sharing
 * `expired` - MLM is no longer in use
 
-Values that are not required may be left blank. These are `institution`, `author` and `specialist`.
+Slots that are not required may be left blank. These are `institution`, `author` and `specialist`.
 
 ### Library category
 
 The library category contains metadata that allows categorize the MLM and to put it in context of scientific research.
 
-The fields are `purpose`, `explanation`, `keywords`, `citations` and, optionally, `links`. All of these fields may be left blank.
+The slots are `purpose`, `explanation`, `keywords`, `citations` and, optionally, `links`. All of these fields may be left blank.
 
 ### Knowledge category
 
-This is where the actual code goes.
+This is where the actual code goes.  
+The Knowledge category consists of the slots:
+
+* `type` - This is always `data-driven`
+* `data` - In this slot data may be read from a database or initialized from constants
+* `evoke` - This slot tells when the MLM should be triggered. At the moment this is not implemented in Arden2ByteCode
+* `logic` - This slots contains program logic needed to make a decision. It can either conclude to `false` or to `true`.
+* `action` - If the `logic` slot concludes `true`, this slot is executed. Mostly, a message is printed out in this slot.
