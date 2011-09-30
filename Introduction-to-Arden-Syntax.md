@@ -71,8 +71,8 @@ The categories make up the top level of the MLM structure as presented in the fo
 
 The maintenance category contains general metadata about the MLM such as author, date of creation, title, etc.
 
-In the sample MLM, the metadata consists of `title`, `mlmname`, `arden` version requirement, `institution`, `author`, `specialist`, `date` and `validation`.  
-Many of these are self-explanatory. For `mlmname` only letters, digits and underscores are allowed (no spaces).  
+In the sample MLM, the metadata consists of `title`, `mlmname`, `arden` version requirement, `institution`, `author`, `specialist`, `date` and `validation`. Many of these are self-explanatory.  
+For `mlmname` only letters, digits and underscores are allowed (no spaces).  
 For `validation` the valid values are:
 
 * `production` - MLM is production ready
