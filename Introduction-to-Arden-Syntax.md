@@ -98,4 +98,4 @@ The Knowledge category consists of the slots:
 * `data` - In this slot data may be read from a database or initialized from constants
 * `evoke` - This slot tells when the MLM should be triggered. At the moment this is not implemented in Arden2ByteCode
 * `logic` - This slots contains program logic needed to make a decision. It can either conclude to `false` or to `true`.
-* `action` - If the `logic` slot concludes `true`, this slot is executed. Mostly, a message is printed out in this slot.
+* `action` - If the `logic` slot concludes `true`, this slot is executed. Mostly, a message is printed out in this slot, like, in the above example "Your blood pressure is too high".
