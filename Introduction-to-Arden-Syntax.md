@@ -80,3 +80,15 @@ For `validation` the valid values are:
 * `research` - MLM is for research purposes
 * `testing` - MLM is used for debugging and sharing
 * `expired` - MLM is no longer in use
+
+Values that are not required may be left blank. These are `institution`, `author` and `specialist`.
+
+### Library category
+
+The library category contains metadata that allows categorize the MLM and to put it in context of scientific research.
+
+The fields are `purpose`, `explanation`, `keywords`, `citations` and, optionally, `links`. All of these fields may be left blank.
+
+### Knowledge category
+
+This is where the actual code goes.
