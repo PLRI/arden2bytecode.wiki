@@ -3,18 +3,19 @@ This wiki page covers some of the features of Arden Syntax. If you want to know 
 ## Sample Medical Logic Module (MLM)
 
 	maintenance:
-	  title: Height check;;
-	  mlmname: height_check;;
+	  title: Blood pressure check;;
+	  mlmname: blood_pressure;;
 	  arden: Version 2.1;;  version: 1.02;;
 	  institution: Technical University Brunswick;;
 	  author: Hannes Flicka (h.flicka@tu-bs.de);;
+	  specialist: ;;
 	  date: 2011-09-20;;
 	  validation: testing;;
 
 	library:
-	  purpose: check how tall a person is;;
-	  explanation: As an example for reading data and writing a message;;
-	  keywords: height; categorization;;
+	  purpose: check if the blood pressure is within limits;;
+	  explanation: This MLM is an example for reading data and writing a message;;
+	  keywords: blood pressure; categorization;;
 	  citations: ;;
 
 	knowledge:
@@ -22,21 +23,21 @@ This wiki page covers some of the features of Arden Syntax. If you want to know 
 
 	  data:
 		/* read the blood pressure */
-		height := read last
-		  {SELECT blood_pressure FROM patient_data}; /* this is specific to your runtime environment */
+		systolic_blood_pressure := read last
+		  {systolic blood pressure}; /* the value in braces is specific to your runtime environment */
 		/* If the height is larger than height_treshold, output a message */
-		height_treshold := 180; 
-		queue_dest := destination
-		  {'queue', 'name'="STDOUT"};
+		systolic_pressure_threshold := 140; 
+		stdout_dest := destination
+		  {stdout};
 	  ;;
 
 	  evoke: null_event;;
 
 	  logic:
-		if (height is not number) then
+		if (systolic_blood_pressure is not number) then
 			conclude false;
 		endif;
-		if (height >= height_threshold) then
+		if (systolic_blood_pressure >= systolic_pressure_threshold) then
 			conclude true;
 		else
 			conclude false;
@@ -44,11 +45,12 @@ This wiki page covers some of the features of Arden Syntax. If you want to know 
 	  ;;
 
 	  action:
-		write "You're quite a tall person"
-		  at queue_dest;
+		write "Your blood pressure is too high"
+		  at stdout_dest;
 	  ;;
 
 	end:
+
 
 ## Medical Logic Module (MLM) Structure
 
