@@ -74,6 +74,7 @@ The maintenance category contains general metadata about the MLM such as author,
 In the sample MLM, the metadata consists of `title`, `mlmname`, `arden` version requirement, `institution`, `author`, `specialist`, `date` and `validation`.  
 Many of these are self-explanatory. For `mlmname` only letters, digits and underscores are allowed (no spaces).  
 For `validation` the valid values are:
+
 * `production` - MLM is production ready
 * `research` - MLM is for research purposes
 * `testing` - MLM is used for debugging and sharing
