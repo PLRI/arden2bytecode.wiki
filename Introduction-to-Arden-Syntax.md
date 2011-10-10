@@ -25,7 +25,7 @@ This wiki page covers some of the features of Arden Syntax. If you want to know 
 		/* read the blood pressure */
 		systolic_blood_pressure := read last
 		  {systolic blood pressure}; /* the value in braces is specific to your runtime environment */
-		/* If the height is larger than height_treshold, output a message */
+		/* If the height is larger than height_threshold, output a message */
 		systolic_pressure_threshold := 140; 
 		stdout_dest := destination
 		  {stdout};
@@ -116,4 +116,4 @@ Another example would be:
 		(systolic_blood_pressure, pulse) := read last 3 from
 		  {systolic blood pressure, pulse};
 
-This example reads the last three values of each of the two different data rows.  
+This example reads the last three values of each of the two different data rows pulse and systolic blood pressure. As you can see, multiple values may be assigned at once.
