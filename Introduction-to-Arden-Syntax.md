@@ -103,7 +103,8 @@ The Knowledge category consists of the slots:
 ### Data slot
 
 In this slot, variables may be initialized from external data.  
-Variables don't have to be declared. You can just set them with the `:=` operator. But note that you should set variables before reading from them.
+Variables don't have to be declared. You can just set them with the `:=` operator. But note that you should set variables before reading from them.  
+Variable specifiers are not case sensitive. They have to begin with a letter and may contain digits and underscores in the subsequent characters.
 
 In the introductory example, the data slot contains the following read statement:
 
