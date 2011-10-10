@@ -87,7 +87,7 @@ Slots that are not required may be left blank. These are `institution`, `author`
 
 The library category contains metadata that allows categorize the MLM and to put it in context of scientific research.
 
-The slots are `purpose`, `explanation`, `keywords`, `citations` and, optionally, `links`. All of these fields may be left blank.
+The slots are `purpose`, `explanation`, `keywords`, `citations` and, optionally, `links`. All of these fields may be left blank if the information is not available.
 
 ### Knowledge category
 
@@ -108,13 +108,34 @@ Variable specifiers are not case sensitive. They have to begin with a letter and
 
 In the introductory example, the data slot contains the following read statement:
 
-		systolic_blood_pressure := read last
-		  {systolic blood pressure};
+	systolic_blood_pressure := read last
+	  {systolic blood pressure};
 
 It is supposed to read a list of blood pressure values and take the last one of these values as denoted by the `last` operator.  
 Another example would be: 
 
-		(systolic_blood_pressure, pulse) := read last 3 from
-		  {systolic blood pressure, pulse};
+	(systolic_blood_pressure, pulse) := read last 3 from
+	  {systolic blood pressure, pulse};
 
 This example reads the last three values of each of the two different data rows pulse and systolic blood pressure. As you can see, multiple values may be assigned at once.
+
+### Logic slot
+
+In this slot, computations are done in order to make a decision.  
+If a `conclude true;` statement is executed during this section, the `action` slot is run in order to inform the user about the results of the MLM. Accordingly, on `conclude false;`, the `action` slot will not be executed.
+
+In the sample MLM `blood_pressure` it is being checked if the systolic blood pressure exceeds the common threshold:
+
+	if (systolic_blood_pressure >= systolic_pressure_threshold) then
+	  conclude true;
+	else
+	  conclude false;
+	endif;
+
+### Action slot
+
+The `action` slot contains the actions that need to be taken if the conditions of the `logic` slot are met.  
+This could be:  
+* Printing a notification message on the screen
+* Sending an e-mail
+* Triggering an alarm
