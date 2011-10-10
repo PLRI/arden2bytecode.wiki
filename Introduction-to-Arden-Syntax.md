@@ -105,9 +105,15 @@ The Knowledge category consists of the slots:
 In this slot, variables may be initialized from external data.  
 Variables don't have to be declared. You can just set them with the `:=` operator. But note that you should set variables before reading from them.
 
-In the introductory example, there is the following read statement:
+In the introductory example, the data slot contains the following read statement:
 
 		systolic_blood_pressure := read last
 		  {systolic blood pressure};
 
-It is supposed to read a list of blood pressure values and take the last one of these values as denoted by the `last` operator.
+It is supposed to read a list of blood pressure values and take the last one of these values as denoted by the `last` operator.  
+Another example would be: 
+
+		(systolic_blood_pressure, pulse) := read last 3 from
+		  {systolic blood pressure, pulse};
+
+This example reads the last three values of each of the two different data rows.  
