@@ -95,7 +95,19 @@ This is where the actual code goes.
 The Knowledge category consists of the slots:
 
 * `type` - This is always `data-driven`
-* `data` - In this slot data may be read from a database or initialized from constants
+* `data` - In this slot, data may be read from a database or initialized from constants
 * `evoke` - This slot tells when the MLM should be triggered. At the moment this is not implemented in Arden2ByteCode
 * `logic` - This slots contains program logic needed to make a decision. It can either conclude to `false` or to `true`.
 * `action` - If the `logic` slot concludes `true`, this slot is executed. Mostly, a message is printed out in this slot, like, in the above example "Your blood pressure is too high".
+
+### Data slot
+
+In this slot, variables may be initialized from external data.  
+Variables don't have to be declared. You can just set them with the `:=` operator. But note that you should set variables before reading from them.
+
+In the introductory example, there is the following read statement:
+
+		systolic_blood_pressure := read last
+		  {systolic blood pressure};
+
+It is supposed to read a list of blood pressure values and take the last one of these values as denoted by the `last` operator.
