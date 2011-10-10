@@ -135,7 +135,18 @@ In the sample MLM `blood_pressure` it is being checked if the systolic blood pre
 ### Action slot
 
 The `action` slot contains the actions that need to be taken if the conditions of the `logic` slot are met.  
-This could be:  
+This could be:
+
 * Printing a notification message on the screen
 * Sending an e-mail
 * Triggering an alarm
+* etc...
+
+In the introductory example, a message is printed on STDOUT.
+
+	action:
+		write "Your blood pressure is too high"
+		  at stdout_dest;
+	;;
+
+The destination `stdout_dest` has been previously declared in the `data` slot. It could be an e-mail destination as well.
