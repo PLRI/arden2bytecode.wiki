@@ -14,9 +14,9 @@ Let's have a look at an example:
 	
 	library:
 	
-	  purpose:  demonstration of arden syntax;;
+	  purpose:  demonstration of sql usage in read statements;;
 	  explanation:  ;;
-	  keywords:  hello world;;
+	  keywords:  read statement, sql;;
 	  citations:  ;;
 	
 	knowledge:
