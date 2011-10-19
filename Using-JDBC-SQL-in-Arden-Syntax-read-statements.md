@@ -44,3 +44,9 @@ Let's have a look at an example:
 	  urgency:  50;;
 	
 	end:
+
+The above MLM reads the last 3 temperature values for person 'A' from the database and computes their average.  
+It is assumed that the database is created as follows:
+
+	create table person (name string, temperature real, timestamp string)
+
