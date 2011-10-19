@@ -69,3 +69,13 @@ The database contains the following data values:
 	insert into person values ('B', 99.6, datetime('now', '-3 day'));
 	insert into person values ('B', 99.2, datetime('now', '-2 day'));
 	insert into person values ('B', 99.7, datetime('now', '-1 day'));
+
+Arden2ByteCode was called with the following command:
+
+	> arden2bytecode -p ..\sqlite-jdbc-3.7.2.jar -d org.sqlite.JDBC -e jdbc:sqlite:person.sqlite -r resource\sql-example.mlm
+
+Thus the output according to the data is:
+
+	The last 3 measured temperature values were: (100.6,101.7,101.2)
+	The average temperature of the last 3 values is: 101.16666666666667
+	There was no return value.
