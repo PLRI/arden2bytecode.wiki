@@ -22,8 +22,8 @@ File `hello_world.mlm`:
 	  type:  data-driven;;
 
 	  data:
-	      queue_dest := destination
-	        {'queue', 'name'="STDOUT"}; /* The 'destination' statement is implementation specific. */
+	      stdout_dest := destination
+	        {stdout}; /* The 'destination' statement is implementation specific. */
 	          /* For further information, have a look at the documentation of 
 	             your runtime environment. In our case, this is arden2bytecode. */
 	      ;;
@@ -36,7 +36,7 @@ File `hello_world.mlm`:
 
 	  action:
 	      write "Hello world!"
-	        at queue_dest; /* The actual output. */
+	        at stdout_dest; /* The actual output. */
 	      ;;
 
 	  urgency:  50;;
