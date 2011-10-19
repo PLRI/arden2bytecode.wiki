@@ -72,7 +72,7 @@ The database contains the following data values:
 
 Arden2ByteCode was called with the following command:
 
-	> arden2bytecode -p ..\sqlite-jdbc-3.7.2.jar -d org.sqlite.JDBC -e jdbc:sqlite:person.sqlite -r resource\sql-example.mlm
+	> arden2bytecode -p ..\sqlite-jdbc-3.7.2.jar -d org.sqlite.JDBC -e jdbc:sqlite:person.sqlite -r sql-example.mlm
 
 Thus the output according to the data is:
 
