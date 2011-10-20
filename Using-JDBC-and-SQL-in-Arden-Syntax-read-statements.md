@@ -100,5 +100,4 @@ Arden2ByteCode features the following options to be used for setting up the MLM 
 Having all these values set up correctly, the read statements are forwarded to the JDBC driver and the returned results are converted to according Arden Syntax data structures.
 
 You can also assign two values in one statement as specified in Arden Syntax:  
-`(name, room_number) := read {select name, room_number from room_plan};`  
-would read two lists with the columns of the returned data set.
+The statement `(name, room_number) := read {select name, room_number from room_plan};` would read two lists with the columns of the returned data set.
