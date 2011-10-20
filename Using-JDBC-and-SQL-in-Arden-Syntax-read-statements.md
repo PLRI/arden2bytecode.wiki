@@ -96,3 +96,9 @@ Arden2ByteCode features the following options to be used for setting up the MLM 
 * **-e**, **--environment**  
   The environment string used in the Arden2ByteCode runtime environment.  JDBC connection strings imply that a JDBC environment is set up.  
   In the above example, I set this to: `jdbc:sqlite:person.sqlite` for the SQLite Driver to be used on the database file `person.sqlite`.
+
+Having all these values set up correctly, the read statements are forwarded to the JDBC driver and the returned results are converted to according Arden Syntax data structures.
+
+You can also assign two values in one statement as specified in Arden Syntax:  
+`(name, room_number) := read {select name, room_number from room_plan};`  
+would read two lists with the columns of the returned data set.
