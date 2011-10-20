@@ -29,7 +29,7 @@
 * **-e**, **--environment**  
   The environment string used in the Arden2ByteCode runtime environment.  JDBC connection strings imply that a JDBC environment is set up.  
   For SQLite, I set this to: `jdbc:sqlite:<dbfile>`. You can also use a blank `<dbfile>` to use a in-memory DB.  
-  For MySQL, things are more complicated. Read [Connector/J docs](http://dev.mysql.com/doc/refman/5.1/en/connector-j-reference-configuration-properties.html).
+  For MySQL, things are more complicated. Read [Connector/J docs](http://dev.mysql.com/doc/refman/5.1/en/connector-j-reference-configuration-properties.html) for more information.
 
 ### Input Files
 All further command line arguments will be regarded as input files.
