@@ -79,3 +79,19 @@ Thus the output according to the data is:
 	The last 3 measured temperature values were: (100.6,101.7,101.2)
 	The average temperature of the last 3 values is: 101.16666666666667
 	There was no return value.
+
+## Now, how does it work?
+
+As you can see, you can use plain SQL in read statements. However, it is important that the JDBC driver is loaded by issuing the right command line.
+
+Arden2ByteCode features the following options:
+
+* -p, --classpath  
+  An additional classpath from where the database driver may be loaded.  
+  For SQLite as used in the above example, I set this to `<path>/sqlite-jdbc-3.7.2.jar`
+* -d, --dbdriver
+  The class name of the database driver.  
+  Again, for SQLite, I used `org.sqlite.JDBC`
+* -e, --environment
+  The environment string used in the Arden2ByteCode runtime environment.  JDBC connection strings imply that a JDBC environment is set up.  
+  In the above example, I set this to: `jdbc:sqlite:person.sqlite` for the SQLite Driver to be used on the database file `person.sqlite`.
