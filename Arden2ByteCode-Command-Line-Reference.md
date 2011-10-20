@@ -16,6 +16,21 @@
 * **-n**, **--nologo**  
   Don't display the header with program name and licensing information.
 
+**Setting up the MLM environment/context**
+
+* **-p**, **--classpath**  
+  An additional classpath from where the database driver may be loaded.  
+  For [SQLite-JDBC](http://www.xerial.org/trac/Xerial/wiki/SQLiteJDBC), this might be `<path>/sqlite-jdbc-3.7.2.jar`, depending on the version.  
+  For [MySQL](http://dev.mysql.com/downloads/connector/j/), it is `<path>/mysql-connector-java-5.1.18-bin.jar`
+* **-d**, **--dbdriver**  
+  The class name of the database driver.  
+  For SQLite, I use `org.sqlite.JDBC`.  
+  For MySQL, this is `com.mysql.jdbc.Driver`.
+* **-e**, **--environment**  
+  The environment string used in the Arden2ByteCode runtime environment.  JDBC connection strings imply that a JDBC environment is set up.  
+  For SQLite, I set this to: `jdbc:sqlite:<dbfile>`. You can also use a blank `<dbfile>` to use a in-memory DB.  
+  For MySQL, things are more complicated. Read [Connector/J docs](http://dev.mysql.com/doc/refman/5.1/en/connector-j-reference-configuration-properties.html).
+
 ### Input Files
 All further command line arguments will be regarded as input files.
 
