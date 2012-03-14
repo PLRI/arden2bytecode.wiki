@@ -16,7 +16,7 @@
 * **-n**, **--nologo**  
   Don't display the header with program name and licensing information.
 * **-a**, **--arguments**  
-  Specify arguments to the MLM. These are available in the MLM data slot via the `argument` identifier.
+  Specify arguments to the MLM. These are available in the MLM data slot via the `argument` identifier.  
   Arguments that are formatted as floating-point numbers (e.g. `12.34e5` or `1234000`) are passed as numbers while all other arguments are passed as strings.
 
 
