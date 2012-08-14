@@ -21,4 +21,4 @@ The following methods of `arden.runtime.ExecutionContext` may be overridden:
   You may use the mapping string for whatever 
   information you need to pass from the MLM to the
   execution context.
-* _(to be continued)_
+* _(to be continued...)_
