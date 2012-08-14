@@ -6,5 +6,5 @@ Any execution context should be a subclass of the abstract class `arden.runtime.
 
 The following methods of `arden.runtime.ExecutionContext` may be overridden:
 
-* `public DatabaseQuery createQuery(String mapping)`  
+* `public DatabaseQuery createQuery(String mapping)`
   This method 
