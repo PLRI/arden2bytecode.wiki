@@ -7,5 +7,17 @@ Any execution context should be a subclass of the abstract class `arden.runtime.
 The following methods of `arden.runtime.ExecutionContext` may be overridden:
 
 * `public DatabaseQuery createQuery(String mapping)`  
-  This method is called when a read statement like `read last 3 from {select * from person}` in a MLM (Medical Logic Module) is executed.  
-  The string `mapping` contains whatever the braces of the read statement contain. These strings are specific to the environment the MLM is attached to. In the above example, I used SQL syntax, because Arden2ByteCode provides an execution context where SQL may be used.
+  This method is called when a read statement like 
+  `read last 3 from {select * from person}` in a MLM 
+  (Medical Logic Module) is executed.  
+  The string `mapping` contains whatever the braces of 
+  the read statement contain (`select * from person` 
+  as of the example). 
+  These strings are specific to the environment the 
+  MLM is attached to. In the above example, I used 
+  SQL syntax, because Arden2ByteCode provides an 
+  execution context where the mapping is passed to a 
+  JDBC SQL driver specified by the user.  
+  You may use the mapping string for whatever 
+  information you need to pass from the MLM to the
+  execution context.
