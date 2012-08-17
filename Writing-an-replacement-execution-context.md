@@ -58,3 +58,8 @@ The following methods of `arden.runtime.ExecutionContext` may be overridden:
 * `public ArdenTime getCurrentTime()`  
   This method is called, whenever `NOW` is stated in a
   MLM.
+
+You may implement these methods as of your needs.  
+The classes `arden.runtime.BaseExecutionContext` and 
+`arden.runtime.StdIOExecutionContext` provide examples of
+how to implement these methods.
