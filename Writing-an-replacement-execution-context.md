@@ -21,4 +21,31 @@ The following methods of `arden.runtime.ExecutionContext` may be overridden:
   You may use the mapping string for whatever 
   information you need to pass from the MLM to the
   execution context.
-* _(to be continued...)_
+* `public ArdenValue getMessage(String mapping)`  
+  This method is called when a message is assigned
+  using the `MESSAGE` statement.  
+  An example would be:  
+  `msg := MESSAGE {pneumonia};`  
+  In this example `pneumonia` would be the mapping
+  string.
+* `public void write(ArdenValue message, String destination)`  
+  This method is called when a write statement is
+  executed.  
+  Example: `WRITE "hello" at dest;`  
+  Here, `message` would be `"hello"` and `destination`
+  would be the destination mapping previously created
+  with a line like `dest := destination{mapping};`.
+* `public ArdenRunnable findModule(String name, String institution)`  
+  This method is run, when another MLM is referenced in
+  a data assign phrase.  
+  Example: `find_allergies := MLM {find_allergies from my_institution};`  
+  In the above example, `find_allergies` is the module
+  name string and `my_institution` is the institution 
+  string.
+* `public ArdenRunnable findInterface(String mapping)`  
+  This method is called, when an interface statement
+  with the specified mapping is executed.
+* `public void callWithDelay(ArdenRunnable mlm, ArdenValue[] arguments, ArdenValue delay)`  
+  This method is executed, when a call statement with
+  a delay is executed.  
+  Example: `mlmx := MLM 'my_mlm' CALL mlmx DELAY 3 days;`
