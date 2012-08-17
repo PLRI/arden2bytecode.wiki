@@ -49,3 +49,12 @@ The following methods of `arden.runtime.ExecutionContext` may be overridden:
   This method is executed, when a call statement with
   a delay is executed.  
   Example: `mlmx := MLM 'my_mlm' CALL mlmx DELAY 3 days;`
+* `public ArdenTime getEventTime()`  
+  This method is called, whenever `EVENTTIME` is called
+  in a MLM.
+* `public ArdenTime getTriggerTime()`  
+  This method is called, whenever `TRIGGERTIME` is called
+  in a MLM.
+* `public ArdenTime getCurrentTime()`  
+  This method is called, whenever `NOW` is stated in a
+  MLM.
