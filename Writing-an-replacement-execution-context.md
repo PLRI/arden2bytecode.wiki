@@ -63,3 +63,7 @@ You may implement these methods as of your needs.
 The classes `arden.runtime.BaseExecutionContext` and 
 `arden.runtime.StdIOExecutionContext` provide examples of
 how to implement these methods.
+
+If you e.g. try to attach a MLM to a certain database or
+any other datasource, you can override the 
+`createQuery()` method as you need it.
