@@ -65,5 +65,6 @@ The classes `arden.runtime.BaseExecutionContext` and
 how to implement these methods.
 
 If you e.g. try to attach a MLM to a certain database or
-any other datasource, you can override the 
-`createQuery()` method as you need it.
+any other datasource, you can for example override the 
+`createQuery()` method and pass the parameters to your
+database query parser.
