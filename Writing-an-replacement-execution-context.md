@@ -68,3 +68,13 @@ If you e.g. try to attach a MLM to a certain database or
 any other datasource, you can for example override the 
 `createQuery()` method and pass the parameters to your
 database query parser.
+
+The `write()` and `getMessage()` methods are intended to
+inform the user of MLM messages. They could be implemented
+as to display information on a GUI or web interface.
+
+`findModule()` and `callWithDelay()` are intended to load
+other MLMs but they can also serve as interface to your
+IT infrastructure meaning you can load programs written in
+other languages than Arden Syntax as well if you want 
+that.
