@@ -16,3 +16,10 @@ If you have opened a MLM file, you can start Arden2ByteCode by right-clicking on
 This is the quick way to launch a MLM.
 
 Further, you can edit the command line options being passed to Arden2ByteCode by creating and editing a launch configuration in the **Run Configurations.../Debug Configurations...** dialog. This dialog is accessible via the **Run** entry in the main menu or via the option in the Run/Debug button popup.
+
+When starting a MLM, the output should be displayed in the console window. You may also be prompted for input in that window if you programmed your MLM that way.
+
+## Support
+
+If you have further questions regarding the plugin, use the E-Mail contact on the following page:  
+<http://arden2bytecode.sf.net/contact>
