@@ -16,8 +16,15 @@
 * **-n**, **--nologo**  
   Don't display the header with program name and licensing information.
 * **-a**, **--arguments**  
-  Specify arguments to the MLM. These are available in the MLM data slot via the `argument` identifier.  
-  Arguments that are formatted as floating-point numbers (e.g. `12.34e+5` or `1234000`) are passed as numbers while all other arguments are passed as strings.
+  Specify arguments to the MLM. These are available in the MLM 
+  data slot via the `argument` identifier.  
+  The parameter after the **-a** flag must be a valid Arden Syntax
+  expression, such as `("arg 1", "arg 2", 34.5)`.  
+  As you can see, strings must be surrounded by quotes which must
+  be properly escaped by your command line interpreter when being
+  passed to Arden2ByteCode.  
+  Example: `$ arden2bytecode -a "(\"arg 1\", \"arg 2\", 34.5)" -r mlmname.mlm`
+  when using Windows or Bash shell syntax.
 
 
 **Setting up the MLM environment/context**
