@@ -24,7 +24,9 @@
   be properly escaped by your command line interpreter when being
   passed to Arden2ByteCode.  
   Example: `$ arden2bytecode -a "(\"arg 1\", \"arg 2\", 34.5)" -r mlmname.mlm`
-  when using Windows or Bash shell syntax.
+  when using Windows or Bash shell syntax.  
+  Also note that you may pass multiple arguments to the **-a** flag,
+  which are then treated as lists and concatenated.
 
 
 **Setting up the MLM environment/context**
