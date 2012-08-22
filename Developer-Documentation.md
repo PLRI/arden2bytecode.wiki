@@ -2,7 +2,7 @@ Information for developers such as how to build Arden2ByteCode
 and the associated Eclipse plugins can be found at:  
 <http://arden2bytecode.sf.net/developerdocs>.
 
-Further, there are many README.md files in the directories of the Eclipse projects of Arden2ByteCode and the associated plugins as well as the Arden2ByteCode homepage. These are:
+In the above developer documents, many README.md files from the directories of the Eclipse projects of Arden2ByteCode and the associated plugins as well as the Arden2ByteCode homepage are put together on a single pages. Apart from the example MLM files, these are:
 
 * <https://github.com/hflicka/arden2bytecode/blob/master/README.md>
 * <https://github.com/hflicka/arden2bytecode-homepage/blob/master/README.md>
