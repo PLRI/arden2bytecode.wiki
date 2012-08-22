@@ -4,5 +4,5 @@ It can be found at <https://github.com/hflicka/example-mlms>.
 
 To download all the files, you can [download a zip file of the repository contents](https://github.com/hflicka/example-mlms/zipball/master) or use the `git` command as follows (provided that you have installed [Git](http://git-scm.com/)):
 
-    git clone https://github.com/hflicka/example-mlms.git
+    $ git clone https://github.com/hflicka/example-mlms.git
 
