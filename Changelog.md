@@ -1,3 +1,8 @@
+### August 2012
+
+* Implemented compilation of metadata into generated .class files
+* Made contents of evoke statement available to the outside via `MedicalLogicModule.getEvoke(...)`
+
 ### April 2012
 
 * Implemented constant expression parser. It is now possible to pass constant Arden Syntax lists of strings
