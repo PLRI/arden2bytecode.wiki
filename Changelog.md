@@ -12,3 +12,4 @@
 
 * Implemented JDBC interface
 * Configuration file parsing
+* Can't remember all. See commit log for details.
