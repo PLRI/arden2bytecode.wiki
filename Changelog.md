@@ -1,6 +1,6 @@
 ### August 2012
 
-* Implemented compilation of metadata into generated .class files
+* Implemented inclusion of metadata into generated .class files
 * Made contents of evoke statement available to the outside world via `MedicalLogicModule.getEvoke(...)`
 
 ### April 2012
