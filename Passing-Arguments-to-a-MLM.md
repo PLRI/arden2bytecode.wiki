@@ -1,4 +1,4 @@
-In Arden2ByteCode, you can pass arguments to Medical Logic Modules (MLMs) and access them in the MLM via the ARGUMENT identifier.
+In Arden2ByteCode, you can pass arguments to Medical Logic Modules (MLMs) and access them in the MLM via the `ARGUMENT` identifier.
 
 An example of how to pass arguments to a MLM and process them is given here:  
 <https://github.com/hflicka/example-mlms/tree/master/passing%20arguments>
