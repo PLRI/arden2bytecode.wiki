@@ -27,7 +27,10 @@
   when using Windows or Bash shell syntax.  
   Also note that you may pass multiple arguments to the **-a** flag,
   which are then treated as lists and concatenated.
-
+* **--daemon**  
+  Starts a daemon that invokes the MLMs given as input files on the 
+  schedule given in the respective evoke slots.  
+  This option replaces **-r** or **-c**.
 
 **Setting up the MLM environment/context**
 
