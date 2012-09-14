@@ -23,3 +23,7 @@ For the evoke slot, you may as well use:
 * A combination of duration, "AFTER TIME OF" and an event the time of which is known
   `evoke: 3 days after time of penicillin_storage;;`
 * A periodic schedule as above
+
+You can start Arden2ByteCode with the `--daemon` option instead of `-r` or `-c` to start a daemon that invokes the MLM on the desired schedule.  
+If this does not suit your needs, you can write an own wrapper that accesses the MLMs evoke slot via `getEvoke()` in the `MedicalLogicModule` interface.  
+Also you can override the ExecutionContexts `getEvent()` method to provide own events.
