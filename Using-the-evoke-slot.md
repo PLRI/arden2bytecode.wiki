@@ -14,8 +14,12 @@ The syntax of the evoke slot is documented in the Arden Syntax standard.
 
 For the evoke slot, you may as well use:
 
-* Fixed dates or timestamps in ISO format
+* Fixed dates or timestamps in ISO format  
+  `evoke: 1992-01-03T14:23:17.0;;`
 * Event variables declared in the data slot
+  `evoke: penicillin_storage;; // must be declared in data slot`
 * A blank evoke statement
+  `evoke: ;;`
 * A combination of duration, "AFTER TIME OF" and an event the time of which is known
+  `evoke: 3 days after time of penicillin_storage;;`
 * A periodic schedule as above
