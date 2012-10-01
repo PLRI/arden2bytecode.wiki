@@ -1,3 +1,8 @@
+### September 2012
+
+* Implemented reading of MLM variables from the 'outside' via `MedicalLogicModule.getValue(String name)`
+* Case insensitivity for Arden Syntax Eclipse Plugin
+
 ### August 2012
 
 * Implemented inclusion of metadata into generated .class files
