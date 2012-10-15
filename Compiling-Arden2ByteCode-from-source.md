@@ -1,12 +1,12 @@
 ## Getting the source
-To use [Arden2ByteCode](https://github.com/hflicka/arden2bytecode), first download or clone the source.
+To use [Arden2ByteCode](https://github.com/PLRI/arden2bytecode), first download or clone the source.
 
 You can use `git clone` as follows:  
-`git clone git://github.com/hflicka/arden2bytecode.git`
+`git clone git://github.com/PLRI/arden2bytecode.git`
 
 Alternatively, you can download a zipball or tarball from the following URLs:  
-Zipball: [https://github.com/hflicka/arden2bytecode/zipball/master](https://github.com/hflicka/arden2bytecode/zipball/master)  
-Tarball: [https://github.com/hflicka/arden2bytecode/tarball/master](https://github.com/hflicka/arden2bytecode/tarball/master)
+Zipball: [https://github.com/PLRI/arden2bytecode/zipball/master](https://github.com/PLRI/arden2bytecode/zipball/master)  
+Tarball: [https://github.com/PLRI/arden2bytecode/tarball/master](https://github.com/PLRI/arden2bytecode/tarball/master)
 
 Clone or extract the files to a directory of your choice.
 
