@@ -1,29 +1,21 @@
 There is an Eclipse plugin including Arden2ByteCode available that simplifies editing and starting MLM files.
 
-Two general ways of installing that plugin are available:
+If you don't have Eclipse yet, you may download the Eclipse IDE for Java Developers at <https://www.eclipse.org/downloads/>. 
 
-* via Eclipse Marketplace
-* via the Eclipse "Install new Software..." wizard
+You can choose between two ways of installing the Editor:
 
-Both ways require you to have **Eclipse version 3.7**. Version 4 will not work as far as I know.
-As of other Eclipse versions, I don't know.
++ via Eclipse Marketplace (**recommended**)
+    0.  Drag and drop the following Button onto a running Eclipse window to install the Arden Syntax Tools: [![Install Button](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/components/drag-drop/installbutton.png)](https://marketplace.eclipse.org/marketplace-client-intro?mpc_install=209263 "Drag and drop into a running Eclipse workspace to install Arden Syntax Tools")
+    0. Follow the installation procedure. When asked if you want to install unsigned software, click OK.
++ via Eclipse Update Site (more complicated, but faster)
+    0.  Go to *Help* &rArr; *Install new Software...* in the Eclipse menu.
+    0.  (*Optional*) Uncheck the *Contact all update sites during install to find required software* checkbox. This is useful to speed up the installation process
+    0. Enter `https://plri.github.io/ardensyntax-eclipse-plugin/update/` as a Software Site into the topmost field. Note that loading the Software Sites content may take a while ("*Pending&hellip;*" entry in the list).
+    0.  Search and mark the *Arden Syntax Editor* to be installed. Click next.
+    0. Follow the installation procedure. When asked if you want to install unsigned software, click OK.
 
-## Installation via Eclise Marketplace
+Once the Arden Syntax Editor is installed, create a new Project (*Java Project*, *General Project*, etc.). When opening or creating a file with the `.mlm` extension in the project, Eclipse will prompt you if you want to add the xText Nature. Choose "yes" to activate the Arden Syntax Editor.
+You should now see the syntax of `.mlm` files in that project being highlighted.
 
-To install via Eclipse Marketplace, drag this link onto a running Eclipse window:  
-[Drag 'n drop on Eclipse](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=209263)
-
-Now you can follow the installation procedure.
-
-## Installation via Eclipse "Install new Software..." wizard
-
-1. Start Eclipse version 3.7 (Indigo)
-2. Click on **Help -> Install new Software...** in the menu
-3. Uncheck the **Contact all update sites during install to find required software** 
-   checkbox to speed up the installation process
-4. Add <http://arden2bytecode.sf.net/eclipse/update/> as a software site. The name given does not matter.  
-   Now Eclipse loads the update site's contents as well as that of Eclipse. This may take a while as Eclipse servers are slow and there is much useless data transmitted.
-5. Mark the **Arden Syntax Editor** to be installed. Click next.
-6. Follow the installation procedure. When asked whether to install unsigned content, click OK.
-7. When the Editor is installed, Eclipse will ask you if you want to add the xText nature to a project when opening a MLM (*.mlm file).
-8. If you added the xText Nature, you should see the syntax of Medical Logic Modules being highlighted.
+To create a new MLM in an empty file hit `ctrl+space` (default) to bring up the content assist window, and select *New module*.  
+To run the MLM, you can start Arden2ByteCode by right-clicking on the file and selecting *Run As&hellip;* &rArr; *Medical Logic Module*.
