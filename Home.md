@@ -1,4 +1,4 @@
-![Arden2ByteCode](https://github.com/PLRI/arden2bytecode/wiki/images/logo.png)
+![Arden2ByteCode](https://plri.github.io/arden2bytecode/images/logo.png)
 
 **Welcome to the Arden2ByteCode wiki!**
 
