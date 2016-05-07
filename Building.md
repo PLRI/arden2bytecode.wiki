@@ -44,6 +44,7 @@ When the input grammar is changed, you will need to regenerate the parser. Befor
 ## Creating distributable files
 
 To create a JAR package file and helper scripts to launch it, call the `jar` target in the build.xml:
+
 - **Using Eclipse**  
   1. Open the build.xml.
   1. Look for the Outline view on the right. If it is not there, open it with *Window* &rArr; *Show View* &rArr; *Outline*.
