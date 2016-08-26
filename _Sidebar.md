@@ -6,6 +6,7 @@
 - [[Arguments]]
 - [[Scheduling]]
 - [[Eclipse Plugin]]
+- [[Using Databases]]
 
 **Arden Syntax**
 - [[Basics]]
@@ -14,5 +15,4 @@
 
 **Development**
 - [[Building]]
-- [[Using Databases]]
 - [[Custom Execution Context]]
