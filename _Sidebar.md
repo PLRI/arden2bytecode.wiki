@@ -5,8 +5,8 @@
 - [[Command Line Options]]
 - [[Arguments]]
 - [[Scheduling]]
-- [[Eclipse Plugin]]
 - [[Using Databases]]
+- [[Eclipse Plugin]]
 
 **Arden Syntax**
 - [[Basics]]
