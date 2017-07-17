@@ -22,9 +22,9 @@ Arden2ByteCode is a Java program, thus it requires a Java Runtime Environment (J
 ## Step 3: Testing the compiler
 
 1. Start a command line or terminal window:
-  - Windows: Type `cmd` in the start menu and hit enter
-  - MacOS: Open your Applications folder, then open the Utilities folder and open a terminal
-  - Linux: Press `ctrl + alt + t` or find it in the menu
+   - Windows: Type `cmd` in the start menu and hit enter
+   - MacOS: Open your Applications folder, then open the Utilities folder and open a terminal
+   - Linux: Press `ctrl + alt + t` or find it in the menu
 
 1. Change to the directory you extracted the files to:  
    `cd /path/to/arden2bytecode`
