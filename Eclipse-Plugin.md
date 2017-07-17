@@ -20,13 +20,13 @@ If you don't have Eclipse yet, you may download the Eclipse IDE for Java Develop
 You can choose between two ways of installing the Arden4Eclipse:
 
 + via Eclipse Marketplace (**recommended**)
-    0. Drag and drop the following Button onto a running Eclipse window to install the Arden4Eclipse: [![Install Button](http://marketplace.eclipse.org/sites/all/themes/solstice/public/images/components/drag-drop/installbutton.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=209263 "Drag to your running Eclipse workspace to install Arden4Eclipse")
-    0. Follow the installation procedure. When asked if you want to install unsigned software, click OK.
+   1. Drag and drop the following Button onto a running Eclipse window to install the Arden4Eclipse: [![Install Button](http://marketplace.eclipse.org/sites/all/themes/solstice/public/images/components/drag-drop/installbutton.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=209263 "Drag to your running Eclipse workspace to install Arden4Eclipse")
+   1. Follow the installation procedure. When asked if you want to install unsigned software, click OK.
 + via Eclipse Update Site (more complicated, but faster)
-    0. Go to _Help_ &rArr; _Install new Software..._ in the Eclipse menu.
-    0. Enter `https://plri.github.io/ardensyntax-eclipse-plugin/update/` as a Software Site into the topmost field. Note that loading the sites content may take a while ("*Pending&hellip;*" entry in the list).
-    0. Mark the _Arden Syntax Editor_ and _Arden2ByteCode Integration_ (optional) to be installed. Click next.
-    0. Follow the installation procedure. When asked if you want to install unsigned software, click OK.
+   1. Go to _Help_ &rArr; _Install new Software..._ in the Eclipse menu.
+   1. Enter `https://plri.github.io/ardensyntax-eclipse-plugin/update/` as a Software Site into the topmost field. Note that loading the sites content may take a while ("*Pending&hellip;*" entry in the list).
+   1. Mark the _Arden Syntax Editor_ and _Arden2ByteCode Integration_ (optional) to be installed. Click next.
+   1. Follow the installation procedure. When asked if you want to install unsigned software, click OK.
 
 ## Using the Editor
 Once Arden4Eclipse is installed, hit `ctrl+n` and create a new _Arden Syntax Project_ or add a new _MLM_ file to an existing project (_Java Project_, _General Project_, etc.). When Eclipse prompts if you want to add the Xtext Nature to the project, choose "yes" to activate the Arden Syntax Editor.
